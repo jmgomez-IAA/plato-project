@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PLATO Project · IAA-CSIC</title>
+<meta name="description" content="IAA-CSIC contribution to ESA's PLATO mission: the Main Electronic Units (MEU), science and team.">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<style>
+:root{--navy:#002f44;--navy2:#001c29;--red:#d01d3a;--ring:#ed1b2f;--coral:#f1666a;--maroon:#970236;--ink:#16232c;--mute:#566570;--line:#e2e7eb;--bg:#f5f7f8}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);line-height:1.6;background:#fff}
+a{color:var(--red)}
+img{max-width:100%}
+.wrap{max-width:1100px;margin:0 auto;padding:0 24px}
+nav{position:sticky;top:0;z-index:10;background:rgba(0,28,41,.94);border-bottom:1px solid rgba(255,255,255,.08)}
+nav .wrap{display:flex;align-items:center;gap:24px;height:60px}
+nav .brand{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font-weight:600;letter-spacing:.02em}
+nav .brand img{width:38px;height:38px}
+nav .brand small{color:#9db3c0;font-weight:400}
+nav ul{list-style:none;display:flex;gap:22px;margin:0 0 0 auto;padding:0}
+nav ul a{color:#c8d6de;text-decoration:none;font-size:14px}
+nav ul a:hover{color:#fff}
+.hero{background:radial-gradient(900px 520px at 72% 45%,#0a4a66 0%,var(--navy) 50%,var(--navy2) 100%);color:#fff;overflow:hidden;position:relative}
+.hero:before{content:"";position:absolute;inset:0;background-image:radial-gradient(1.2px 1.2px at 8% 18%,#fff9,transparent),radial-gradient(1px 1px at 28% 72%,#fff7,transparent),radial-gradient(1.3px 1.3px at 47% 12%,#fff8,transparent),radial-gradient(1px 1px at 88% 82%,#fff6,transparent),radial-gradient(1px 1px at 64% 88%,#fff6,transparent),radial-gradient(1.2px 1.2px at 18% 92%,#fff6,transparent),radial-gradient(1px 1px at 93% 14%,#fff7,transparent),radial-gradient(1px 1px at 38% 40%,#fff5,transparent)}
+.hero:after{content:"";position:absolute;left:-10%;right:-10%;top:58%;height:420px;border-radius:50%;border:2px solid rgba(241,102,106,.18);transform:rotate(-8deg)}
+.hero .wrap{display:grid;grid-template-columns:1fr 1.1fr;align-items:center;gap:24px;min-height:540px;position:relative;z-index:1}
+.eyebrow{display:inline-block;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#ffc2c4;border:1px solid rgba(241,102,106,.55);border-radius:999px;padding:4px 12px}
+.hero h1{font-size:68px;line-height:1;margin:18px 0 8px;letter-spacing:.04em}
+.hero h1 span{color:var(--coral)}
+.hero .sub{font-size:19px;color:#c8d6de;margin:0 0 18px}
+.hero p{color:#e3ebef;max-width:480px}
+.btns{display:flex;gap:12px;margin-top:24px;flex-wrap:wrap}
+.btn{display:inline-block;padding:10px 18px;border-radius:6px;text-decoration:none;font-weight:600;font-size:14px}
+.btn.p{background:var(--red);color:#fff}
+.btn.p:hover{background:var(--ring)}
+.btn.s{border:1px solid #6f8d9c;color:#fff}
+.btn.s:hover{border-color:#fff}
+.hero img.sat{display:block;width:112%;max-width:none;margin-right:-10%;filter:drop-shadow(0 30px 40px rgba(0,0,0,.45))}
+.facts{background:var(--navy2);color:#fff;border-top:3px solid var(--red)}
+.facts .wrap{display:grid;grid-template-columns:repeat(6,1fr)}
+.fact{padding:22px 10px;border-left:1px solid rgba(255,255,255,.08);text-align:center}
+.fact:first-child{border-left:0}
+.fact b{display:block;font-size:26px}
+.fact span{font-size:12px;color:#9db3c0;text-transform:uppercase;letter-spacing:.08em}
+section{padding:72px 0}
+section.alt{background:var(--bg)}
+h2{font-size:32px;margin:0 0 8px;color:var(--navy)}
+h2:after{content:"";display:block;width:48px;height:3px;background:var(--red);margin-top:10px}
+h3{color:var(--navy);margin:0 0 8px}
+.lead{color:var(--mute);font-size:18px;max-width:780px}
+.two{display:grid;grid-template-columns:1.2fr 1fr;gap:40px;margin-top:28px;align-items:start}
+.card{background:#fff;border:1px solid var(--line);border-radius:10px;padding:22px;height:100%}
+.card p{margin:0}
+.card.accent{border-top:4px solid var(--red)}
+.tag{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:2px 8px;border-radius:4px;background:#fde8ea;color:var(--maroon);margin-bottom:8px}
+.tag.m{background:#e2edf2;color:var(--navy)}
+.legend{display:flex;gap:10px;margin-top:14px}
+.tl{position:relative;margin-top:28px;padding-left:30px}
+.tl:before{content:"";position:absolute;left:8px;top:6px;bottom:6px;width:2px;background:linear-gradient(var(--navy),var(--red))}
+.ev{position:relative;display:grid;grid-template-columns:130px 1fr;gap:16px;padding:10px 0}
+.ev:before{content:"";position:absolute;left:-28px;top:16px;width:12px;height:12px;border-radius:50%;background:#fff;border:3px solid var(--navy)}
+.ev.iaa:before{border-color:var(--red)}
+.ev.next:before{background:var(--red);border-color:var(--red);box-shadow:0 0 0 6px rgba(208,29,58,.2)}
+.ev time{font-weight:700;color:var(--navy)}
+.ev p{margin:0}
+.three{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:28px}
+.people{display:grid;grid-template-columns:1fr 1fr;gap:32px;margin-top:28px}
+.people ul{list-style:none;padding:0;margin:0}
+.people li{padding:8px 0;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;gap:12px}
+.people li span{color:var(--mute);font-size:14px;text-align:right}
+.people li.pi{font-weight:600}
+.people li.pi span{color:var(--red);font-weight:600}
+.links{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:28px}
+.links a{display:block;text-decoration:none;color:var(--ink)}
+.links a .card{transition:border-color .15s}
+.links a:hover .card{border-color:var(--red)}
+.links small{color:var(--mute)}
+footer{background:var(--navy2);color:#c8d6de;padding:52px 0 24px;font-size:14px}
+footer a{color:#ffc2c4}
+footer .top{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:40px}
+footer h4{color:#fff;margin:0 0 8px;font-size:15px}
+footer p{margin:0}
+.logos{background:#fff;border-radius:10px;padding:20px 24px;margin:32px 0 18px}
+.logos .row{display:flex;align-items:center;justify-content:space-around;gap:28px;flex-wrap:wrap}
+.logos img{height:56px;width:auto}
+.logos img.sq{height:64px}
+.logos img.iaa{height:76px}
+.logos .partners{display:flex;align-items:center;justify-content:center;gap:16px;margin-top:16px;padding-top:14px;border-top:1px solid var(--line);color:var(--mute);font-size:12px;text-transform:uppercase;letter-spacing:.08em}
+.logos .partners img{height:40px}
+.ack{font-size:13px;color:#9db3c0;border-left:3px solid var(--red);padding-left:12px;margin:0}
+.copy{margin-top:26px;padding-top:16px;border-top:1px solid rgba(255,255,255,.08);font-size:12px;color:#7891a0;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+@media(max-width:860px){
+ nav ul{display:none}
+ .hero .wrap,.two,.three,.people,.links,footer .top{grid-template-columns:1fr}
+ .hero .wrap{min-height:0;padding-top:40px;padding-bottom:20px}
+ .hero h1{font-size:48px}
+ .hero img.sat{width:100%;margin:0}
+ .facts .wrap{grid-template-columns:repeat(3,1fr)}
+ .fact:nth-child(4){border-left:0}
+ .fact{border-top:1px solid rgba(255,255,255,.08)}
+ section{padding:52px 0}
+ .ev{grid-template-columns:1fr;gap:0}
+ .logos img{height:44px}
+}
+</style>
+</head>
+<body>
+
+<nav><div class="wrap">
+  <a class="brand" href="#top"><img src="assets/plato-logo.png" alt="ESA PLATO mission patch">PLATO Project <small>· IAA-CSIC</small></a>
+  <ul>
+    <li><a href="#mission">Mission</a></li>
+    <li><a href="#timeline">Timeline</a></li>
+    <li><a href="#engineering">Engineering</a></li>
+    <li><a href="#science">Science</a></li>
+    <li><a href="#people">People</a></li>
+  </ul>
+</div></nav>
+
+<header class="hero" id="top"><div class="wrap">
+  <div>
+    <span class="eyebrow">ESA M3 mission · Launch end of 2026</span>
+    <h1>PLA<span>TO</span></h1>
+    <p class="sub">PLAnetary Transits and Oscillations of stars</p>
+    <p>ESA's planet hunter will survey more than 200,000 bright stars to find Earth-like planets in the habitable zone of Sun-like stars. At the IAA-CSIC we design and build the <strong>Main Electronic Units (MEU)</strong>, the on-board brain that turns the images of 26 cameras into light curves.</p>
+    <div class="btns"><a class="btn p" href="#engineering">Our contribution</a><a class="btn s" href="#timeline">Timeline</a></div>
+  </div>
+  <div><img class="sat" src="assets/satellite.png" alt="Illustration of the PLATO spacecraft with its 26 cameras" width="1143" height="760"></div>
+</div></header>
+
+<div class="facts"><div class="wrap">
+  <div class="fact"><b>26</b><span>cameras</span></div>
+  <div class="fact"><b>12 cm</b><span>aperture each</span></div>
+  <div class="fact"><b>&gt;200k</b><span>bright stars</span></div>
+  <div class="fact"><b>L2</b><span>1.5 million km</span></div>
+  <div class="fact"><b>Ariane 6</b><span>launcher</span></div>
+  <div class="fact"><b>2 MEU</b><span>built at IAA</span></div>
+</div></div>
+
+<section id="mission"><div class="wrap">
+  <h2>The mission</h2>
+  <p class="lead">PLATO is the third medium-class mission of ESA's Cosmic Vision programme. It will find and characterise terrestrial planets around Sun-like stars and, through asteroseismology, measure the masses, radii and ages of their host stars.</p>
+  <div class="two">
+    <div>
+      <p>Its 26 telescopes together collect light like a 1-metre-class telescope over a field of view thousands of times the area of the full Moon. The data volume far exceeds what can be sent to Earth, so images are processed on board: the centroids and light curves of the target stars are computed and the rest is discarded.</p>
+      <p>The spacecraft is built by OHB with Thales Alenia Space and Beyond Gravity. The payload is provided by ESA and the PLATO Mission Consortium, a collaboration of European research institutes and industry.</p>
+    </div>
+    <div class="card accent">
+      <span class="tag">IAA-CSIC role</span>
+      <h3>The brain of PLATO</h3>
+      <p>IAA leads the design and development of the two Main Electronic Units. Each MEU integrates 6 processing computers (N-DPU, one per two cameras), 2 SpaceWire routers and a power supply (MEU-PSU, developed by IAC). Built together with Thales Alenia Space España and Crisa-Airbus, each unit draws under 30&nbsp;W and weighs under 11&nbsp;kg.</p>
+    </div>
+  </div>
+</div></section>
+
+<section class="alt" id="timeline"><div class="wrap">
+  <h2>Timeline</h2>
+  <div class="legend"><span class="tag m">Mission</span><span class="tag">IAA-CSIC</span></div>
+  <div class="tl">
+    <div class="ev"><time>Feb 2014</time><p>PLATO selected as ESA's M3 mission in the Cosmic Vision 2015–2025 programme.</p></div>
+    <div class="ev"><time>Jun 2017</time><p>Mission adopted: PLATO moves into development.</p></div>
+    <div class="ev"><time>Oct 2018</time><p>Construction begins with OHB as prime contractor.</p></div>
+    <div class="ev iaa"><time>2020</time><p>IAA and IAC integrate the Engineering Model of the MEU, later delivered to DLR for integration with the data processing system.</p></div>
+    <div class="ev iaa"><time>Feb 2022</time><p>MEU Critical Design Review passed.</p></div>
+    <div class="ev"><time>Mar 2024</time><p>First ten camera flight models ready for integration.</p></div>
+    <div class="ev"><time>Jan 2025</time><p>Launch contract signed with Arianespace: PLATO will fly on Ariane 6.</p></div>
+    <div class="ev iaa"><time>2025</time><p>MEU flight units delivered to OHB and integrated with the PLATO instrument.</p></div>
+    <div class="ev"><time>Oct 2025</time><p>Completed spacecraft ready for final tests at ESA's test centre (ESTEC).</p></div>
+    <div class="ev iaa"><time>Jan–Apr 2026</time><p>“In Search of New Earths”, the IAA-CSIC exhibition on PLATO, opens at the MUNCYT. <a href="https://platonuevastierras.iaa.es/">Visit the exhibition</a></p></div>
+    <div class="ev"><time>Jan–Jul 2026</time><p>Vibration, thermal-vacuum and electromagnetic-compatibility tests completed.</p></div>
+    <div class="ev next"><time>End of 2026</time><p><strong>Launch</strong> on Ariane 6 from Europe's Spaceport in Kourou and transfer to L2.</p></div>
+  </div>
+</div></section>
+
+<section id="engineering"><div class="wrap">
+  <h2>Engineering</h2>
+  <p class="lead">The IAA Instrumentation Unit (UDIT) develops all the hardware models of the MEU required by the PLATO mission.</p>
+  <div class="three">
+    <div class="card"><h3>MEU</h3><p>Two boxes, each with 6 N-DPUs built around a System-on-Chip that groups 2 processors and 6 SpaceWire interfaces in a single IC.</p></div>
+    <div class="card"><h3>Ground support</h3><p>IAA also provides the consortium with the N-DPU simulator for FEE operation and the N-DPU EGSE for instrument integration and verification.</p></div>
+    <div class="card"><h3>UDIT</h3><p>Optics, mechanics, electronics and software laboratories, a mechanical workshop and two ISO 8 clean rooms. <a href="https://udit.iaa.csic.es">udit.iaa.csic.es</a></p></div>
+  </div>
+</div></section>
+
+<section class="alt" id="science"><div class="wrap">
+  <h2>Science</h2>
+  <p class="lead">PLATO combines planetary transits with asteroseismology, the study of the global oscillations of stars, to characterise planets and their host stars together.</p>
+  <div class="three">
+    <div class="card"><span class="tag m">Planets</span><h3>Transits</h3><p>Planet radii to about 2% from high-precision photometry of bright stars, and masses to about 10% with ground-based radial-velocity follow-up.</p></div>
+    <div class="card"><span class="tag m">Stars</span><h3>Asteroseismology</h3><p>Stellar masses to 10%, radii to 1–2% and ages to 10% of the main-sequence lifetime.</p></div>
+    <div class="card"><span class="tag m">Strategy</span><h3>Observing</h3><p>Long pointings for small planets in the habitable zone of Sun-like stars, plus shorter pointings along the galactic plane for shorter-period planets.</p></div>
+  </div>
+</div></section>
+
+<section id="people"><div class="wrap">
+  <h2>People</h2>
+  <p class="lead">A multidisciplinary team from <a href="https://www.iaa.csic.es">IAA-CSIC</a>, <a href="https://www.ugr.es">UGR</a>, <a href="https://www.uv.es">UV</a>, <a href="https://www.uliege.be">ULiège</a> and <a href="https://www.upm.es">UPM</a>. Contact: <a href="mailto:plato@iaa.es">plato@iaa.es</a></p>
+  <div class="people">
+    <div><h3>Engineering team</h3><ul>
+      <li class="pi">Julio Rodríguez Gómez<span>Technical PI</span></li>
+      <li>Rosario Sanz Mesa<span>Project Manager</span></li>
+      <li>José María Jerónimo Zafra<span>Electronic Engineer</span></li>
+      <li>Juan Manuel Gómez López<span>Electronic / Firmware Engineer</span></li>
+      <li>Beatriz Aparicio del Moral<span>Electronic Engineer</span></li>
+      <li>Miguel Andrés Sánchez Carrasco<span>Mechanical Engineer</span></li>
+      <li>Nicolás Robles Muñoz<span>Electronic Technician</span></li>
+      <li>Carmen Pastor Morales<span>Software Engineer</span></li>
+      <li>Francisco Asís Lobón Villanueva<span>Software Engineer</span></li>
+      <li>Gian Paolo Candini<span>Test Engineer</span></li>
+    </ul></div>
+    <div><h3>Science team</h3><ul>
+      <li class="pi">Javier Pascual Granado<span>Scientific PI</span></li>
+      <li>Rafael Garrido Haba<span>Ad honorem</span></li>
+      <li>Antonio Claret dos Santos<span>Researcher</span></li>
+      <li>Eloy Rodríguez Martínez<span>Researcher</span></li>
+      <li>Susana Martín Ruiz<span>Researcher</span></li>
+      <li>Mariel Lares Martiz<span>Researcher</span></li>
+      <li>Sebastiano de Franciscis<span>Researcher</span></li>
+      <li>José Ramón Rodón Ortiz<span>Software Engineer</span></li>
+      <li>Alejandro Ramón Ballesta<span>PhD student</span></li>
+      <li>Juan Carlos Suárez Yanes<span>Researcher · UGR</span></li>
+      <li>Antonio García Hernández<span>Researcher · UGR</span></li>
+      <li>Andrés Moya Bedón<span>Researcher · UV</span></li>
+      <li>Miriam Rodríguez Sánchez<span>UV</span></li>
+    </ul></div>
+  </div>
+</div></section>
+
+<section class="alt"><div class="wrap">
+  <h2>Learn more</h2>
+  <div class="links">
+    <a href="https://sci.esa.int/web/plato"><div class="card"><h3>ESA · PLATO</h3><small>The mission at ESA Science and Technology</small></div></a>
+    <a href="https://platomission.com/"><div class="card"><h3>PLATO Mission Consortium</h3><small>News, instrument and science</small></div></a>
+    <a href="https://platonuevastierras.iaa.es/"><div class="card"><h3>En busca de Nuevas Tierras</h3><small>IAA-CSIC travelling exhibition</small></div></a>
+  </div>
+</div></section>
+
+<footer><div class="wrap">
+  <div class="top">
+    <div><h4>Instituto de Astrofísica de Andalucía (IAA-CSIC)</h4>
+      <p>Glorieta de la Astronomía s/n, 18008 Granada, Spain<br><a href="https://www.iaa.csic.es">www.iaa.csic.es</a></p></div>
+    <div><h4>Instrumentation Unit</h4><p>UDIT · IAA-CSIC<br><a href="https://udit.iaa.csic.es">udit.iaa.csic.es</a></p></div>
+    <div><h4>Contact</h4><p><a href="mailto:plato@iaa.es">plato@iaa.es</a></p></div>
+  </div>
+  <div class="logos">
+    <div class="row">
+      <img class="iaa" src="assets/iaa-severo-ochoa.png"alt="Instituto de Astrofísica de Andalucía · Excelencia Severo Ochoa">
+      <img src="assets/miciu-cdti.webp" alt="Gobierno de España, Ministerio de Ciencia, Innovación y Universidades · CDTI Innovación">
+      <img class="sq" src="assets/aei.webp" alt="Agencia Estatal de Investigación">
+      <img class="sq" src="assets/union-europea.png" alt="Unión Europea">
+      <img src="assets/fondos-europeos.png" alt="Fondos Europeos">
+    </div>
+    <div class="partners">In collaboration with <img src="assets/thales-alenia-space.png" alt="Thales Alenia Space"></div>
+  </div>
+  <p class="ack"><strong>Acknowledgements.</strong> The IAA-CSIC contribution to PLATO is supported by the Spanish Ministry of Science, Innovation and Universities through the State Research Agency (AEI) and CDTI, with European Union funds, and by the Severo Ochoa Centre of Excellence accreditation of the IAA-CSIC. PLATO is a mission of the European Space Agency (ESA).</p>
+  <div class="copy"><span>© 2026 IAA-CSIC · PLATO Project</span><span>Mission patch: ESA · Spacecraft image: <a href="https://platonuevastierras.iaa.es/">En busca de Nuevas Tierras</a> (IAA-CSIC)</span></div>
+</div></footer>
+
+</body>
+</html>
