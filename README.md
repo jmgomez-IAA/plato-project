@@ -8,7 +8,9 @@ Static one-page site for the IAA-CSIC PLATO Project (replacement for the old Dru
 
 ## Deploy
 
-Copy `index.html` and `assets/` to the web root. Nothing else is required.
+Published with GitHub Pages from `main` (root): https://jmgomez-iaa.github.io/plato-project/
+
+Every push to `main` republishes the site within a minute or two. `.nojekyll` makes Pages serve the files as they are.
 
 ## Preview locally
 
